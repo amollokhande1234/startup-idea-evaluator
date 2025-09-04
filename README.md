@@ -27,14 +27,17 @@ UpIdea is a Flutter mobile app that lets users submit, track, and interact with 
 ---
 
 ## Screenshots
-| Splash Screen | Home Screen | LeaderBoard | Home Screen | LeaderBoard Screen | 
-|------------|--------------|-------------|
-| ![Home](assets/outputs/SplashScreen.png) | ![Details](assets/outputs/HomeScreen.png) | ![Leaderboard](assets/outputs/leaderBoard.png) |
 
+### Main Screens
+| Splash Screen | Home Screen | LeaderBoard |
+|---------------|------------|-------------|
+| ![Splash](assets/outputs/SplashScreen.png) | ![Home](assets/outputs/HomeScreen.png) | ![Leaderboard](assets/outputs/leaderBoard.png) |
 
-| Infomation Screen | Submission Screen | Share |
-|------------|--------------|-------------|
-| ![Home](assets/outputs/Info.png) | ![Details](assets/outputs/SubmissionPage.png) | ![Details](assets/outputs/share.png) | 
+### Other Screens
+| Information Screen | Submission Screen | Share Screen |
+|-------------------|-----------------|-------------|
+| ![Info](assets/outputs/Info.png) | ![Submission](assets/outputs/SubmissionPage.png) | ![Share](assets/outputs/share.png) |
+
 
 ---
 
